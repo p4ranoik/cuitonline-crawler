@@ -5,12 +5,13 @@ import csv
 import random
 import time
 
-NOT_FOUND_RESULTS_MSG = 'Su búsqueda no obtuvo resultados' 
 
-CSV_FILE_NAME = "personas.csv"
 
 FIRST_DOCUMENT_NUMBER = 30000000 
 DOCUMENT_NUMBER_QUANTITY = 100
+
+CSV_FILE_NAME = "personas.csv"
+NOT_FOUND_RESULTS_MSG = 'Su búsqueda no obtuvo resultados' 
 
 payload = ""
 headers = {
